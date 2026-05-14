@@ -444,13 +444,13 @@ async function trackPackage(){
 
     placeIcons(result.path);
 
-    const vehicleSpeed = Math.floor(Math.random() * 21) + 40;
+    const vehicleSpeed = Math.floor(Math.random() * 11) + 30;
 
     const distance = result.distance;
 
     const distanceKm = (distance / 1000).toFixed(1);
 
-    const eta = Math.ceil((distance / 1000) / vehicleSpeed) * 60;
+    const eta = Math.ceil(((distance / 1000) / vehicleSpeed) * 60);
     
     document.getElementById('distanceText').innerText = distanceKm + ' Km';
 
