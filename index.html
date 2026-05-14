@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Delivery Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Smart Delivery Tracker</h1>
+
+        <div class="input-section">
+            <input
+                type="text"
+                id="resiInput"
+                placeholder="Ex: TRXXXX"
+            >
+
+            <button onclick="trackPackage()">Track Package</button>
+
+        </div>
+
+        <div class="info-box" id="infoBox" style="display:none">
+            <p>
+                <strong>Distance:</strong>
+                <span id="distanceText">-</span>
+            </p>
+            <p>
+                <strong>ETA:</strong>
+                <span id="etaText">-</span>
+            </p>
+        </div>
+
+        <div id="mapContainer" style="display:none">
+            <svg id="roadSVG"></svg>
+
+            <svg id="pathSVG"></svg>
+
+            <div id="storeIcon" style="display:none">🏪</div>
+
+            <div id="houseIcon" style="display:none">🏠</div>
+
+            <div id="driverIcon" style="display:none">🛵</div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
